@@ -1,0 +1,6 @@
+{
+  "name": "Naughty Platypus & PlatypiOS",
+  "description": "Cyberpunk dystopia blacklight showcase for Naughty Platypus and PlatypiOS featuring both product logos, all anime-styled Gotchis, live desktop preview, and free downloads.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

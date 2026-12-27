@@ -1,0 +1,732 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [7 0 R 9 0 R 11 0 R 13 0 R] /Count 4 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+6 0 obj
+<< /Length 2413 >>
+stream
+0.02 0.01 0.05 rg
+0 0 612 792 re f
+0 0.94 1 rg
+0 784 612 8 re f
+0.66 0.33 0.97 rg
+306 784 180 8 re f
+0.13 1 0.53 rg
+486 784 126 8 re f
+0 0.94 1 RG
+1.5 w
+48 420 516 280 re S
+0.05 0.03 0.12 rg
+54 426 504 268 re f
+BT
+/F3 11 Tf
+0.13 1 0.53 rg
+1 0 0 1 76 650 Tm
+(CYBERPUNK BLACKLIGHT EDITION  //  RELEASE 2.4.1) Tj
+ET
+BT
+/F2 34 Tf
+0.95 0.97 1 rg
+1 0 0 1 76 598 Tm
+(Naughty Platypus) Tj
+ET
+BT
+/F2 34 Tf
+0 0.94 1 rg
+1 0 0 1 76 558 Tm
+(& PlatypiOS) Tj
+ET
+BT
+/F1 16 Tf
+0.78 0.82 0.93 rg
+1 0 0 1 76 518 Tm
+(Official User Guide, Gotchi Companion Manual) Tj
+ET
+BT
+/F1 16 Tf
+0.78 0.82 0.93 rg
+1 0 0 1 76 496 Tm
+(& Multi-Platform Installation Reference) Tj
+ET
+0.66 0.33 0.97 RG
+1 w
+76 472 m 530 472 l S
+BT
+/F3 10 Tf
+0.62 0.68 0.82 rg
+1 0 0 1 76 448 Tm
+(macOS  |  Windows  |  Linux  |  Android APK  |  PlatypiOS ISO  |  Pi 5 ARM64) Tj
+ET
+BT
+/F2 15 Tf
+0.66 0.33 0.97 rg
+1 0 0 1 48 374 Tm
+(Contents) Tj
+ET
+0.3 0.2 0.52 RG
+0.75 w
+48 364 m 564 364 l S
+BT
+/F1 11.5 Tf
+0.94 0.96 1 rg
+1 0 0 1 48 340 Tm
+(1. Two Products, Zero Paywalls — Overview & Architecture) Tj
+ET
+BT
+/F1 11.5 Tf
+0.94 0.96 1 rg
+1 0 0 1 48 318 Tm
+(2. Installing Naughty Platypus \(macOS, Windows, Linux & Android APK\)) Tj
+ET
+BT
+/F1 11.5 Tf
+0.94 0.96 1 rg
+1 0 0 1 48 296 Tm
+(3. Flashing & Booting PlatypiOS \(x86_64 ISO & Raspberry Pi 5 ARM64\)) Tj
+ET
+BT
+/F1 11.5 Tf
+0.94 0.96 1 rg
+1 0 0 1 48 274 Tm
+(4. Gotchi Companion Roster — Voltix, Nox, Moss & Nova) Tj
+ET
+BT
+/F1 11.5 Tf
+0.94 0.96 1 rg
+1 0 0 1 48 252 Tm
+(5. Blacklight Spectrum Presets & Quack Shell Command Reference) Tj
+ET
+BT
+/F1 11.5 Tf
+0.94 0.96 1 rg
+1 0 0 1 48 230 Tm
+(6. Portable Local Folders, LAN Sync & SHA-256 Verification) Tj
+ET
+0.04 0.07 0.11 rg
+48 88 516 98 re f
+0.13 1 0.53 RG
+1 w
+48 88 516 98 re S
+BT
+/F2 11 Tf
+0.13 1 0.53 rg
+1 0 0 1 66 158 Tm
+(Release Promise — $0 Forever) Tj
+ET
+BT
+/F1 10 Tf
+0.94 0.96 1 rg
+1 0 0 1 66 136 Tm
+(No accounts, no cloud subscriptions, no telemetry, and no locked Gotchis.) Tj
+ET
+BT
+/F1 10 Tf
+0.94 0.96 1 rg
+1 0 0 1 66 118 Tm
+(Your notes, audio loops, themes, and anime companions live in plain local) Tj
+ET
+BT
+/F1 10 Tf
+0.94 0.96 1 rg
+1 0 0 1 66 102 Tm
+(folders you own outright: ~/burrow/   ~/pond/   ~/.platypi/) Tj
+ET
+0.45 0.25 0.72 RG
+0.75 w
+48 46 m 564 46 l S
+BT
+/F1 8.5 Tf
+0.62 0.68 0.82 rg
+1 0 0 1 48 30 Tm
+(Naughty Platypus & PlatypiOS v2.4.1  |  User Guide  |  Free Forever \($0\)) Tj
+ET
+BT
+/F3 8.5 Tf
+0 0.94 1 rg
+1 0 0 1 516 30 Tm
+(Page 1 / 4) Tj
+ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 6 0 R >>
+endobj
+8 0 obj
+<< /Length 3444 >>
+stream
+0.02 0.01 0.05 rg
+0 0 612 792 re f
+0 0.94 1 rg
+0 784 612 8 re f
+0.66 0.33 0.97 rg
+306 784 180 8 re f
+0.13 1 0.53 rg
+486 784 126 8 re f
+BT
+/F3 10 Tf
+0 0.94 1 rg
+1 0 0 1 48 734 Tm
+(SECTION 01 & 02) Tj
+ET
+BT
+/F2 24 Tf
+0.94 0.96 1 rg
+1 0 0 1 48 706 Tm
+(Installation Across Every Platform) Tj
+ET
+0.66 0.33 0.97 RG
+1 w
+48 694 m 564 694 l S
+BT
+/F2 14 Tf
+0 0.94 1 rg
+1 0 0 1 48 664 Tm
+(Naughty Platypus Companion App) Tj
+ET
+BT
+/F1 10.5 Tf
+0.94 0.96 1 rg
+1 0 0 1 48 642 Tm
+(macOS \(Apple Silicon & Intel Universal, 42.4 MB\)  -  NaughtyPlatypus-2.4.1-universal.dmg) Tj
+ET
+0.06 0.04 0.14 rg
+48 614 516 22 re f
+BT
+/F3 9.5 Tf
+0.13 1 0.53 rg
+1 0 0 1 58 621 Tm
+(brew install --cask naughty-platypus) Tj
+ET
+BT
+/F1 10.5 Tf
+0.94 0.96 1 rg
+1 0 0 1 48 586 Tm
+(Windows 10/11 \(x64 & ARM64, 46.8 MB\)  -  NaughtyPlatypus-2.4.1-x64.msi) Tj
+ET
+0.06 0.04 0.14 rg
+48 558 516 22 re f
+BT
+/F3 9.5 Tf
+0.13 1 0.53 rg
+1 0 0 1 58 565 Tm
+(winget install MonotremeLabs.NaughtyPlatypus) Tj
+ET
+BT
+/F1 10.5 Tf
+0.94 0.96 1 rg
+1 0 0 1 48 530 Tm
+(Linux \(x86_64 & aarch64 Wayland/X11, 39.1 MB\)  -  naughty-platypus-2.4.1-x86_64.AppImage) Tj
+ET
+0.06 0.04 0.14 rg
+48 502 516 22 re f
+BT
+/F3 9.5 Tf
+0.13 1 0.53 rg
+1 0 0 1 58 509 Tm
+(curl -fsSL https://get.naughtyplatypus.app/install.sh | sh) Tj
+ET
+BT
+/F2 12.5 Tf
+1 0.16 0.52 rg
+1 0 0 1 48 472 Tm
+(Android APK \(Universal ARM64 / v7a, 28.6 MB\)) Tj
+ET
+BT
+/F1 10 Tf
+0.94 0.96 1 rg
+1 0 0 1 48 452 Tm
+(File: NaughtyPlatypus-2.4.1-universal.apk  \(Android 10 or newer\)) Tj
+ET
+BT
+/F1 10 Tf
+0.94 0.96 1 rg
+1 0 0 1 48 434 Tm
+(Includes mobile Gotchi pocket dock, Burrow Notes Markdown viewer, and LAN sync.) Tj
+ET
+0.06 0.04 0.14 rg
+48 404 516 22 re f
+BT
+/F3 9.5 Tf
+0.13 1 0.53 rg
+1 0 0 1 58 411 Tm
+(adb install -r NaughtyPlatypus-2.4.1-universal.apk) Tj
+ET
+0.35 0.22 0.58 RG
+0.75 w
+48 374 m 564 374 l S
+BT
+/F2 14 Tf
+0.13 1 0.53 rg
+1 0 0 1 48 344 Tm
+(PlatypiOS Operating System Images) Tj
+ET
+BT
+/F1 10.5 Tf
+0.94 0.96 1 rg
+1 0 0 1 48 320 Tm
+(UEFI x86_64 Live USB & Desktop ISO \(684 MB\)  -  platypios-2.4.1-amd64.iso) Tj
+ET
+BT
+/F1 9.5 Tf
+0.72 0.78 0.9 rg
+1 0 0 1 48 302 Tm
+(Minimum: 2 GB RAM, 8 GB USB drive or SSD. Boots in 1.8 seconds with 312 MB idle RAM.) Tj
+ET
+0.06 0.04 0.14 rg
+48 272 516 22 re f
+BT
+/F3 9.5 Tf
+0 0.94 1 rg
+1 0 0 1 58 279 Tm
+(sudo dd if=platypios-2.4.1-amd64.iso of=/dev/sdX bs=4M status=progress) Tj
+ET
+BT
+/F1 10.5 Tf
+0.94 0.96 1 rg
+1 0 0 1 48 242 Tm
+(Raspberry Pi 5 / ARM64 Image \(548 MB\)  -  platypios-2.4.1-rpi5-arm64.img.xz) Tj
+ET
+BT
+/F1 9.5 Tf
+0.72 0.78 0.9 rg
+1 0 0 1 48 224 Tm
+(Flash directly to microSD or NVMe using Raspberry Pi Imager or xzcat + dd.) Tj
+ET
+0.06 0.04 0.14 rg
+48 194 516 22 re f
+BT
+/F3 9.5 Tf
+0 0.94 1 rg
+1 0 0 1 58 201 Tm
+(xzcat platypios-2.4.1-rpi5-arm64.img.xz | sudo dd of=/dev/sdX bs=4M) Tj
+ET
+0.07 0.03 0.12 rg
+48 92 516 72 re f
+0.66 0.33 0.97 RG
+1 w
+48 92 516 72 re S
+BT
+/F2 10.5 Tf
+0.85 0.65 1 rg
+1 0 0 1 64 142 Tm
+(Verify Checksums & GitHub Releases Note) Tj
+ET
+BT
+/F1 9.5 Tf
+0.94 0.96 1 rg
+1 0 0 1 64 122 Tm
+(Large binary installers \(.dmg, .msi, .AppImage, .apk, .iso, .img.xz\) should be attached) Tj
+ET
+BT
+/F1 9.5 Tf
+0.94 0.96 1 rg
+1 0 0 1 64 106 Tm
+(to GitHub Releases and verified against SHA256SUMS.txt before flashing or installing.) Tj
+ET
+0.45 0.25 0.72 RG
+0.75 w
+48 46 m 564 46 l S
+BT
+/F1 8.5 Tf
+0.62 0.68 0.82 rg
+1 0 0 1 48 30 Tm
+(Naughty Platypus & PlatypiOS v2.4.1  |  User Guide  |  Free Forever \($0\)) Tj
+ET
+BT
+/F3 8.5 Tf
+0 0.94 1 rg
+1 0 0 1 516 30 Tm
+(Page 2 / 4) Tj
+ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 8 0 R >>
+endobj
+10 0 obj
+<< /Length 3312 >>
+stream
+0.02 0.01 0.05 rg
+0 0 612 792 re f
+0 0.94 1 rg
+0 784 612 8 re f
+0.66 0.33 0.97 rg
+306 784 180 8 re f
+0.13 1 0.53 rg
+486 784 126 8 re f
+BT
+/F3 10 Tf
+1 0.16 0.52 rg
+1 0 0 1 48 734 Tm
+(SECTION 03) Tj
+ET
+BT
+/F2 24 Tf
+0.94 0.96 1 rg
+1 0 0 1 48 706 Tm
+(All Four Anime-Styled Gotchis) Tj
+ET
+1 0.16 0.52 RG
+1 w
+48 694 m 564 694 l S
+BT
+/F1 10.5 Tf
+0.78 0.82 0.93 rg
+1 0 0 1 48 668 Tm
+(Every Gotchi ships unlocked and free across Naughty Platypus and PlatypiOS.) Tj
+ET
+0.03 0.08 0.14 rg
+48 540 516 106 re f
+0 0.94 1 RG
+1.2 w
+48 540 516 106 re S
+BT
+/F2 16 Tf
+0 0.94 1 rg
+1 0 0 1 66 618 Tm
+(01. Voltix  -  Cyber Cyan  \(Lv. 28  |  Energy 85%\)) Tj
+ET
+BT
+/F3 10 Tf
+0.78 0.82 0.93 rg
+1 0 0 1 66 596 Tm
+(Archetype: Arc Platypus   |   Move: Surge Pulse   |   Habitat: Neo-Osaka Rain Alley) Tj
+ET
+BT
+/F1 10 Tf
+0.94 0.96 1 rg
+1 0 0 1 66 572 Tm
+(Cheeky electric platypus companion reacting to keyboard shortcuts, rotary knob turns,) Tj
+ET
+BT
+/F1 10 Tf
+0.94 0.96 1 rg
+1 0 0 1 66 556 Tm
+(and incoming desktop alerts with bright cyber cyan anime lightning bursts.) Tj
+ET
+0.09 0.03 0.16 rg
+48 416 516 106 re f
+0.75 0.52 0.99 RG
+1.2 w
+48 416 516 106 re S
+BT
+/F2 16 Tf
+0.75 0.52 0.99 rg
+1 0 0 1 66 494 Tm
+(02. Nox  -  Ultraviolet  \(Lv. 34  |  Energy 91%\)) Tj
+ET
+BT
+/F3 10 Tf
+0.78 0.82 0.93 rg
+1 0 0 1 66 472 Tm
+(Archetype: Prism Shadow   |   Move: Blacklight Rift   |   Habitat: Sector 07 Arcade) Tj
+ET
+BT
+/F1 10 Tf
+0.94 0.96 1 rg
+1 0 0 1 66 448 Tm
+(Late-night stealth Gotchi thriving under pure ultraviolet tubes. Activates smoothly) Tj
+ET
+BT
+/F1 10 Tf
+0.94 0.96 1 rg
+1 0 0 1 66 432 Tm
+(when you toggle Deep Ultraviolet dark sessions in PlatypiOS.) Tj
+ET
+0.02 0.1 0.09 rg
+48 292 516 106 re f
+0.13 1 0.53 RG
+1.2 w
+48 292 516 106 re S
+BT
+/F2 16 Tf
+0.13 1 0.53 rg
+1 0 0 1 66 370 Tm
+(03. Moss  -  Acid Green  \(Lv. 22  |  Energy 94%\)) Tj
+ET
+BT
+/F3 10 Tf
+0.78 0.82 0.93 rg
+1 0 0 1 66 348 Tm
+(Archetype: Biolum Sprout   |   Move: Phosphor Bloom   |   Habitat: Glass Vault) Tj
+ET
+BT
+/F1 10 Tf
+0.94 0.96 1 rg
+1 0 0 1 66 324 Tm
+(Calm bioluminescent sprout companion that brightens as you complete checklists inside) Tj
+ET
+BT
+/F1 10 Tf
+0.94 0.96 1 rg
+1 0 0 1 66 308 Tm
+(Burrow Notes and keeps idle battery draw low on ARM64 hardware.) Tj
+ET
+0.12 0.03 0.1 rg
+48 168 516 106 re f
+1 0.16 0.52 RG
+1.2 w
+48 168 516 106 re S
+BT
+/F2 16 Tf
+1 0.16 0.52 rg
+1 0 0 1 66 246 Tm
+(04. Nova  -  Plasma  \(Lv. 40  |  Energy 97%\)) Tj
+ET
+BT
+/F3 10 Tf
+0.78 0.82 0.93 rg
+1 0 0 1 66 224 Tm
+(Archetype: Skyline Runner   |   Move: Chroma Overdrive   |   Habitat: Upper Helipad) Tj
+ET
+BT
+/F1 10 Tf
+0.94 0.96 1 rg
+1 0 0 1 66 200 Tm
+(High-energy winged Gotchi that dashes across glowing neon rings whenever Pond Player) Tj
+ET
+BT
+/F1 10 Tf
+0.94 0.96 1 rg
+1 0 0 1 66 184 Tm
+(kicks into high-tempo lossless synth loops across your displays.) Tj
+ET
+BT
+/F1 10 Tf
+0.72 0.78 0.9 rg
+1 0 0 1 48 118 Tm
+(Tip: Press Trigger Aura on any Gotchi card or open its fullscreen lightbox to replay) Tj
+ET
+BT
+/F1 10 Tf
+0.72 0.78 0.9 rg
+1 0 0 1 48 102 Tm
+(anime speedline charge bursts. All motion respects prefers-reduced-motion automatically.) Tj
+ET
+0.45 0.25 0.72 RG
+0.75 w
+48 46 m 564 46 l S
+BT
+/F1 8.5 Tf
+0.62 0.68 0.82 rg
+1 0 0 1 48 30 Tm
+(Naughty Platypus & PlatypiOS v2.4.1  |  User Guide  |  Free Forever \($0\)) Tj
+ET
+BT
+/F3 8.5 Tf
+0 0.94 1 rg
+1 0 0 1 516 30 Tm
+(Page 3 / 4) Tj
+ET
+endstream
+endobj
+11 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 10 0 R >>
+endobj
+12 0 obj
+<< /Length 2943 >>
+stream
+0.02 0.01 0.05 rg
+0 0 612 792 re f
+0 0.94 1 rg
+0 784 612 8 re f
+0.66 0.33 0.97 rg
+306 784 180 8 re f
+0.13 1 0.53 rg
+486 784 126 8 re f
+BT
+/F3 10 Tf
+0.13 1 0.53 rg
+1 0 0 1 48 734 Tm
+(SECTION 04 & 05) Tj
+ET
+BT
+/F2 24 Tf
+0.94 0.96 1 rg
+1 0 0 1 48 706 Tm
+(Blacklight Themes & Quack Shell) Tj
+ET
+0.13 1 0.53 RG
+1 w
+48 694 m 564 694 l S
+BT
+/F2 14 Tf
+0 0.94 1 rg
+1 0 0 1 48 662 Tm
+(Live Blacklight Spectrum Presets) Tj
+ET
+BT
+/F3 10 Tf
+0 0.94 1 rg
+1 0 0 1 48 636 Tm
+(Cyber Cyan & UV   #00f0ff / #a855f7 / #22ff88   \(365nm balanced blacklight\)) Tj
+ET
+BT
+/F3 10 Tf
+0.75 0.52 0.99 rg
+1 0 0 1 48 616 Tm
+(Deep Ultraviolet  #c084fc / #ff2a85 / #00f0ff   \(350nm pure UV purple tube\)) Tj
+ET
+BT
+/F3 10 Tf
+0.13 1 0.53 rg
+1 0 0 1 48 596 Tm
+(Acid Biosphere    #22ff88 / #00e5ff / #a855f7   \(395nm phosphor green glow\)) Tj
+ET
+BT
+/F3 10 Tf
+1 0.16 0.52 rg
+1 0 0 1 48 576 Tm
+(Plasma Midnight   #ff2a85 / #8b5cf6 / #39ff14   \(378nm skyline broadcast\)) Tj
+ET
+0.35 0.22 0.58 RG
+0.75 w
+48 548 m 564 548 l S
+BT
+/F2 14 Tf
+0.75 0.52 0.99 rg
+1 0 0 1 48 518 Tm
+(Quack Shell Command Reference) Tj
+ET
+0.04 0.03 0.12 rg
+48 314 516 192 re f
+0 0.94 1 RG
+0.9 w
+48 314 516 192 re S
+BT
+/F3 10 Tf
+0.13 1 0.53 rg
+1 0 0 1 66 478 Tm
+(help              List all built-in shell commands) Tj
+ET
+BT
+/F3 10 Tf
+0.94 0.96 1 rg
+1 0 0 1 66 454 Tm
+(uname             Print PlatypiOS kernel & compositor info) Tj
+ET
+BT
+/F3 10 Tf
+0.94 0.96 1 rg
+1 0 0 1 66 430 Tm
+(ls                List mounted ~/burrow and ~/pond folders) Tj
+ET
+BT
+/F3 10 Tf
+0.94 0.96 1 rg
+1 0 0 1 66 406 Tm
+(notes             Report total and open Burrow Notes count) Tj
+ET
+BT
+/F3 10 Tf
+0 0.94 1 rg
+1 0 0 1 66 382 Tm
+(theme <name>      Switch live desktop: basalt | slate | mist) Tj
+ET
+BT
+/F3 10 Tf
+0.94 0.96 1 rg
+1 0 0 1 66 358 Tm
+(fortune           Print a field note from the creek) Tj
+ET
+BT
+/F3 10 Tf
+0.94 0.96 1 rg
+1 0 0 1 66 334 Tm
+(clear             Clear terminal session output) Tj
+ET
+BT
+/F2 14 Tf
+0.13 1 0.53 rg
+1 0 0 1 48 274 Tm
+(Portable Data Folders & LAN Sync) Tj
+ET
+BT
+/F3 10.5 Tf
+0 0.94 1 rg
+1 0 0 1 48 248 Tm
+(~/burrow/    Plain Markdown notes, diagrams, and checklists) Tj
+ET
+BT
+/F3 10.5 Tf
+0.13 1 0.53 rg
+1 0 0 1 48 226 Tm
+(~/pond/      Lossless FLAC and WAV synth focus loops) Tj
+ET
+BT
+/F3 10.5 Tf
+0.75 0.52 0.99 rg
+1 0 0 1 48 204 Tm
+(~/.platypi/  Gotchi unlocks, MIDI knob bindings & UV presets) Tj
+ET
+BT
+/F2 12 Tf
+0.94 0.96 1 rg
+1 0 0 1 48 158 Tm
+(GitHub Pages Hosting & Support) Tj
+ET
+BT
+/F1 10 Tf
+0.78 0.82 0.93 rg
+1 0 0 1 48 136 Tm
+(This site deploys as a 100% static bundle via .github/workflows/deploy-pages.yml.) Tj
+ET
+BT
+/F1 10 Tf
+0.78 0.82 0.93 rg
+1 0 0 1 48 118 Tm
+(Contact: hello@naughtyplatypus.app   |   Copyright 2026 Naughty Platypus Project) Tj
+ET
+0.45 0.25 0.72 RG
+0.75 w
+48 46 m 564 46 l S
+BT
+/F1 8.5 Tf
+0.62 0.68 0.82 rg
+1 0 0 1 48 30 Tm
+(Naughty Platypus & PlatypiOS v2.4.1  |  User Guide  |  Free Forever \($0\)) Tj
+ET
+BT
+/F3 8.5 Tf
+0 0.94 1 rg
+1 0 0 1 516 30 Tm
+(Page 4 / 4) Tj
+ET
+endstream
+endobj
+13 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 12 0 R >>
+endobj
+xref
+0 14
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000135 00000 n 
+0000000205 00000 n 
+0000000280 00000 n 
+0000000348 00000 n 
+0000002813 00000 n 
+0000002959 00000 n 
+0000006455 00000 n 
+0000006601 00000 n 
+0000009966 00000 n 
+0000010114 00000 n 
+0000013110 00000 n 
+trailer
+<< /Size 14 /Root 1 0 R >>
+startxref
+13258
+%%EOF
